@@ -6,29 +6,34 @@
 <p>This Privacy Policy explains what data the Nixora Server Ads Discord bot ("Nixora", "we") collects, why we collect it, and how it is used.</p>
 
 <h2>1. Data we store</h2>
-<p>Nixora only stores data about <strong>servers</strong>, not personal data about individual users:</p>
+<p><strong>About servers that use Nixora:</strong></p>
 <ul>
 <li><strong>Server ID</strong>: to know which server the settings belong to</li>
-<li><strong>Ad channel ID</strong>: the channel chosen with <code>/setup channel</code></li>
-<li><strong>Ad text</strong>: the description written with <code>/ad set</code></li>
-<li><strong>Invite link</strong>: a permanent invite the bot creates for your server's ad</li>
-<li><strong>Bump data</strong>: the time of your server's last bump and the total number of bumps</li>
+<li><strong>Channel IDs</strong>: the ad channel and submissions channel chosen with <code>/setup</code></li>
 </ul>
+<p><strong>About people who submit an ad:</strong></p>
+<ul>
+<li><strong>Discord user ID</strong>: so each person has one ad and can replace it</li>
+<li><strong>Ad text</strong>: the message posted in a submissions channel, including its invite link</li>
+<li><strong>Advertised server name and ID</strong>: read from the invite link</li>
+<li><strong>Submission time</strong></li>
+</ul>
+<p>Nixora also stores when the last ad was posted and which ad it was, so ads rotate fairly.</p>
 
-<h2>2. Data we display but don't store</h2>
-<p>When an ad is shown, Nixora reads your server's name, icon, and member count from Discord at that moment. This is not saved.</p>
+<h2>2. Message content</h2>
+<p>Nixora reads messages <strong>only in channels set as submissions channels</strong>. Each message there is treated as an ad: it is saved and then deleted from the channel. Messages in all other channels are ignored and never stored.</p>
 
 <h2>3. Data we do NOT collect</h2>
-<p>Nixora does not read or store message content, direct messages, user profiles, IP addresses, or member lists.</p>
+<p>Nixora does not store direct messages, messages outside submissions channels, user profiles, IP addresses, or member lists. When an ad is posted, the advertised server's icon and member count are read from Discord at that moment and not saved.</p>
 
 <h2>4. How data is used</h2>
-<p>Stored data is used only to run the bot: saving your settings, showing your ad in other servers, and enforcing bump cooldowns. We do not sell, rent, or share data with third parties. Your ad and invite link are, by design, shown publicly in other servers that use Nixora.</p>
+<p>Stored data is used only to run the bot: saving server settings and showing submitted ads in other servers on a rotation. We do not sell, rent, or share data with third parties. Your ad and invite link are, by design, shown publicly in other servers that use Nixora.</p>
 
 <h2>5. Where data is stored</h2>
 <p>Data is stored on the server that hosts the bot and is only accessible to the bot's owner.</p>
 
 <h2>6. Data retention and deletion</h2>
-<p>Data is kept while your server uses Nixora. To have your server's data deleted, open a request at the contact link below and include your server ID. Running <code>/setup disable</code> stops your server from receiving ads. You can also delete the bot's invite link from your server settings at any time.</p>
+<p>Server settings are deleted when Nixora is removed from a server. Ads stay in the rotation until they are replaced, removed by the bot owner, or their invite link stops working (then they are deleted automatically). To have your ad or data deleted, open a request at the contact link below and include your Discord user ID or server ID.</p>
 
 <h2>7. Children</h2>
 <p>Nixora is intended for users who meet Discord's minimum age requirement. We do not knowingly collect data from children.</p>
